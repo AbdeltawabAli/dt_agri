@@ -1,0 +1,15 @@
+# Python and local setup
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+
+# Generated outputs
+/*.csv
+/day_*.png
+/forecast_day.png
+*.joblib
+*.db
+*.db-*
+*.sqlite*

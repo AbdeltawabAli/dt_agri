@@ -1,0 +1,6 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+joblib
+paho-mqtt>=2,<3
