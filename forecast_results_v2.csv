@@ -1,0 +1,5 @@
+Model,RMSE on schedule (%),RMSE on threshold (%)
+Persistence baseline,1.275,1.571
+"GB, no plan, trained on both policies",2.575,0.858
+"GB + plan, trained on schedule only",0.541,0.721
+"GB + plan, trained on both policies",0.56,0.14

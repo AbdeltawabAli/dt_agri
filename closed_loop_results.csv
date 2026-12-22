@@ -1,0 +1,4 @@
+Controller,Water (L),Stress min (<25%),Over-wet min (>35%),Mean soil (%),Min soil (%),Pump starts
+schedule,10800.0,3095,0,25.82,22.3,18
+threshold,11960.0,0,0,28.77,25.22,11
+twin,12000.0,0,0,29.03,27.08,20

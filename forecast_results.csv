@@ -1,0 +1,5 @@
+Model,MAE (%),RMSE (%),Train time (s)
+Persistence (baseline),0.667,1.275,0.0
+Ridge regression,0.514,0.81,0.08
+Random Forest,0.279,0.636,6.729
+Gradient Boosting,0.267,0.62,1.614
