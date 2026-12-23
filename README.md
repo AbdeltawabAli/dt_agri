@@ -16,9 +16,9 @@ A simulated greenhouse that forecasts soil moisture one hour ahead and uses the 
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
     Plant[Simulated greenhouse] -->|Sensor readings| MQTT[Local MQTT broker]
-    MQTT -->|Readings and recent history| Twin[Python twin controller]
+    MQTT -->|Sensor readings| Twin[Python twin controller]
     Twin -->|Pump and fan commands| MQTT
     MQTT -->|Next-minute commands| Plant
     MQTT -->|Sensor stream| View[Blender 3D view]
